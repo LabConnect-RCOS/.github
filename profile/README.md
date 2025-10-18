@@ -1,6 +1,12 @@
 # Labconnect
 
-<p align="center">A centralized website to connect RPI undergraduate students with research or lab positions posted by professors, graduate students, or lab staff.</p>
+<div align="center">
+    <a href="https://github.com/LabConnect-RCOS/LabConnect-Backend">
+        <img src="https://raw.githubusercontent.com/LabConnect-RCOS/LabConnect-Frontend/refs/heads/main/src/images/LabConnect_Logo-removebg-preview.png" alt="LabConnect Logo" width="360">
+    </a>
+    <br><br>
+    <p align="center">A centralized website to connect RPI undergraduate students with research or lab positions posted by professors, graduate students, or lab staff.</p>
+</div>
 
 ## Project Contributors
 
